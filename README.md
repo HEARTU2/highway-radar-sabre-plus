@@ -1,5 +1,7 @@
 # SABRE Plus for Highway Radar
 
+> **Unofficial stopgap build.** This branch is [SABRE Plus](https://github.com/nicglazkov/highway-radar-sabre-plus) 1.11.1 by nicglazkov, MIT, plus one change: other SABRE hosts (such as Vela Maps) can receive alerts after you allow them ([pull request #57](https://github.com/nicglazkov/highway-radar-sabre-plus/pull/57)). It is signed with a different key from the official app, so it replaces the official app only after uninstalling it. Once an official release includes the change, uninstall this build and install the official one. Report problems with this build here, not upstream.
+
 <img align="right" width="104" src="docs/screenshots/app-icon.png" alt="App icon">
 
 [![CI](https://github.com/nicglazkov/highway-radar-sabre-plus/actions/workflows/ci.yml/badge.svg)](https://github.com/nicglazkov/highway-radar-sabre-plus/actions/workflows/ci.yml)
