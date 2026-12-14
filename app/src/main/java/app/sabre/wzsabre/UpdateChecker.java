@@ -18,9 +18,9 @@ public final class UpdateChecker {
     private UpdateChecker() {}
 
     static final String RELEASES_API =
-            "https://api.github.com/repos/nicglazkov/highway-radar-sabre-plus/releases/latest";
+            "https://api.github.com/repos/HEARTU2/highway-radar-sabre-plus/releases/latest";
     public static final String RELEASES_PAGE =
-            "https://github.com/nicglazkov/highway-radar-sabre-plus/releases/latest";
+            "https://github.com/HEARTU2/highway-radar-sabre-plus/releases/latest";
 
     public static final class Result {
         public final String latestVersion;   // normalized, e.g. "1.6"

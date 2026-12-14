@@ -36,7 +36,7 @@
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:label="SABRE Plus"
+        android:label="@string/app_name"
         android:theme="@android:style/Theme.Material.Light">
 
         <activity
@@ -69,8 +69,10 @@
         </receiver>
 
         <!-- SABRE Broadcast Receiver -->
+        <!-- A SABRE host calls <package>.MainBroadcastReceiver. This build's package is
+             app.sabre.wzsabre.vela, so the receiver is a subclass under that name. -->
         <receiver
-            android:name=".MainBroadcastReceiver"
+            android:name="app.sabre.wzsabre.vela.MainBroadcastReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="app.sabre.HANDSHAKE" />

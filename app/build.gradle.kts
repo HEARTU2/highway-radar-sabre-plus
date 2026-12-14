@@ -18,13 +18,13 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "app.sabre.wzsabre"
+        applicationId = "app.sabre.wzsabre.vela"
         // minSdk 24: LcsSource uses Map.computeIfAbsent (API 24). Nothing runs
         // Highway Radar on Android 6.0 (API 23), so this drops no real users.
         minSdk = 24
         targetSdk = 35
         versionCode = 30
-        versionName = "1.11.1-allowlist.1"
+        versionName = "1.11.1-vela.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

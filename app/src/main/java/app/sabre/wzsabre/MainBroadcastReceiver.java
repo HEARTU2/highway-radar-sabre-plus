@@ -122,7 +122,7 @@ public class MainBroadcastReceiver extends BroadcastReceiver {
         String pkg = context.getPackageName();
         JSONObject response = new JSONObject();
         response.put("id",           pkg);
-        response.put("name",         "SABRE Plus (CHP, Waze, Caltrans)");
+        response.put("name",         "SABRE Plus for Vela (CHP, Waze, Caltrans)");
         response.put("package_name", pkg);
         response.put("version",      BuildConfig.VERSION_NAME);
         JSONArray sources = new JSONArray();
@@ -146,7 +146,7 @@ public class MainBroadcastReceiver extends BroadcastReceiver {
         // the last field Highway Radar 3.2 accepts in a discovery response. Do NOT
         // re-add the old "update_url" field: HR 3.2 no longer accepts it and parses the
         // discovery response strictly, so an extra key breaks discovery.
-        response.put("alternative_startup_activity", pkg + ".AltStartupActivity");
+        response.put("alternative_startup_activity", AltStartupActivity.class.getName());
         Intent resp = new Intent(responseAction);
         resp.setPackage(target);   // deliver only to HR or an allowed host
         resp.putExtra("data", response.toString());
